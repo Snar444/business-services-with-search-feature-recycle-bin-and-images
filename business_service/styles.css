@@ -1,0 +1,128 @@
+body {
+	font-family: "Arial";
+	background-color: black;
+	color: white;
+	margin: 20px 40px;
+}
+
+h1 {
+	color: white;
+}
+
+a {
+	color: white;
+	font-weight: bold;
+	margin-right: 8px;
+}
+
+a:hover {
+	color: #bbb;
+}
+
+label {
+	display: inline-block;
+	width: 200px;
+	font-weight: bold;
+}
+
+input {
+	font-size: 1.5em;
+	height: 50px;
+	width: 200px;
+}
+
+input[type="submit"] {
+	background-color: white;
+	color: black;
+	border: none;
+	cursor: pointer;
+}
+
+input[type="submit"]:hover {
+	background-color: #bbb;
+}
+
+.container {
+	background-color: #111;
+	border-color: white;
+	border-width: 2px;
+	padding: 10px 20px 20px;
+	height: auto !important;
+	overflow: auto;
+}
+
+table {
+	background-color: #111;
+	border-collapse: collapse;
+}
+
+table, th, td {
+	border: 1px solid #666;
+}
+
+th {
+	background-color: white;
+	color: black;
+}
+
+th, td {
+	padding: 8px;
+	text-align: left;
+}
+
+
+input[type="password"] {
+	font-size: 1.5em;
+	height: 50px;
+	width: 200px;
+}
+
+.message {
+	padding: 10px 15px;
+	border-radius: 4px;
+	font-weight: bold;
+	max-width: 500px;
+}
+
+.message.error {
+	background-color: #5a1a1a;
+	border: 1px solid #ff6b6b;
+	color: #ffb3b3;
+}
+
+.message.success {
+	background-color: #1a4a2a;
+	border: 1px solid #5fd88a;
+	color: #b6f2c9;
+}
+
+.topbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #111;
+	border: 1px solid #666;
+	padding: 10px 15px;
+	margin-bottom: 20px;
+}
+
+.thumb {
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border: 1px solid #666;
+	display: block;
+}
+
+input[type="file"] {
+	font-size: 1em;
+	height: auto;
+	width: auto;
+	max-width: 300px;
+}
+
+.restoreBtn input[type="submit"] {
+	font-size: 1em;
+	height: 40px;
+	width: 100px;
+}
